@@ -1,0 +1,9 @@
+# Artefatos gerados e configuração local
+out/
+target/
+build/
+.idea/
+*.iml
+.vscode/
+.env
+.DS_Store
